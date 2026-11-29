@@ -379,4 +379,93 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
     });
+
+    // Lightbox Gallery Logic
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const closeBtn = document.querySelector('.lightbox-close');
+    const prevBtn = document.querySelector('.lightbox-prev');
+    const nextBtn = document.querySelector('.lightbox-next');
+    const counter = document.querySelector('.lightbox-counter');
+    const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+
+    let currentIndex = 0;
+
+    function closeLightbox() {
+        if (!lightbox) return;
+        lightbox.classList.remove('active');
+        lightbox.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        if (galleryItems[currentIndex]) galleryItems[currentIndex].focus();
+    }
+
+    function openLightbox(index) {
+        if (!lightbox || galleryItems.length === 0) return;
+        currentIndex = index;
+        const src = galleryItems[currentIndex].getAttribute('data-src');
+        if (!src) {
+            closeLightbox();
+            return;
+        }
+        lightboxImg.src = src;
+        if (counter) {
+            counter.textContent = `${currentIndex + 1} / ${galleryItems.length}`;
+        }
+
+        if (prevBtn && nextBtn) {
+            const displayVal = galleryItems.length <= 1 ? 'none' : 'block';
+            prevBtn.style.display = displayVal;
+            nextBtn.style.display = displayVal;
+        }
+
+        lightbox.classList.add('active');
+        lightbox.setAttribute('aria-hidden', 'false');
+        if (closeBtn) closeBtn.focus();
+        document.body.style.overflow = 'hidden';
+    }
+
+    function nextImage() {
+        if (galleryItems.length <= 1) return;
+        currentIndex = (currentIndex + 1) % galleryItems.length;
+        openLightbox(currentIndex);
+    }
+
+    function prevImage() {
+        if (galleryItems.length <= 1) return;
+        currentIndex = (currentIndex - 1 + galleryItems.length) % galleryItems.length;
+        openLightbox(currentIndex);
+    }
+
+    galleryItems.forEach((item, index) => {
+        item.addEventListener('click', (e) => {
+            e.stopPropagation();
+            openLightbox(index);
+        });
+        item.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                e.stopPropagation();
+                openLightbox(index);
+            }
+        });
+    });
+
+    if (lightbox) {
+        if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
+        if (nextBtn) nextBtn.addEventListener('click', nextImage);
+        if (prevBtn) prevBtn.addEventListener('click', prevImage);
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('active')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') nextImage();
+            if (e.key === 'ArrowLeft') prevImage();
+        });
+    }
 });

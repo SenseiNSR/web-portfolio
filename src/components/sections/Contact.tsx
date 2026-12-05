@@ -1,8 +1,9 @@
 "use client";
 
 import { m } from "framer-motion";
-import { FileText, Github, Linkedin, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { FileText, Github, Linkedin, MapPin, MessageCircle, Phone } from "lucide-react";
 import { PROFILE } from "@/data/portfolio";
+import { EmailButton } from "@/components/ui/EmailButton";
 
 export function Contact() {
 
@@ -31,7 +32,7 @@ export function Contact() {
               development, and software engineering opportunities.
             </p>
             <div className="flex flex-col gap-1.5 pt-1 font-mono text-xs text-metallic-400 sm:flex-row sm:gap-5">
-              <a href={`tel:${PROFILE.phone.replace(/\s/g, "")}`} className="inline-flex items-center gap-1.5 transition-colors hover:text-metallic-100">
+              <a href={`tel:${PROFILE.phone.replace(/\s/g, "")}`} className="inline-flex items-center gap-1.5 whitespace-nowrap transition-colors hover:text-metallic-100">
                 <Phone className="h-3.5 w-3.5 text-steel-400" />
                 {PROFILE.phone}
               </a>
@@ -43,13 +44,7 @@ export function Contact() {
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
-            <a
-              href={`mailto:${PROFILE.email}`}
-              className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-metallic-100 px-4 py-2.5 text-sm font-semibold text-graphite-950 transition-transform hover:-translate-y-0.5 hover:bg-white"
-            >
-              <Mail className="h-4 w-4" />
-              <span>{PROFILE.email}</span>
-            </a>
+            <EmailButton email={PROFILE.email} />
 
             <a
               href={PROFILE.whatsapp}

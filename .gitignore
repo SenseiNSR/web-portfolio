@@ -22,3 +22,6 @@ next-env.d.ts
 
 # local tooling
 /.claude/
+
+# old one-off helper scripts kept locally
+/_old-scripts/

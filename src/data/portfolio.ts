@@ -75,9 +75,9 @@ export const PROFILE = {
   github: "https://github.com/SenseiNSR",
   linkedin: "https://www.linkedin.com/in/nahar-singh-rana-985026342",
   resumeUrl: "/resume.pdf",
-  portraitUrl: "/images/profile.jpg",
+  portraitUrl: "/images/profile-cutout.webp",
   portraitWidth: 791,
-  portraitHeight: 913,
+  portraitHeight: 823,
 };
 
 export const PROJECTS: ProjectItem[] = [
@@ -143,7 +143,7 @@ export const PROJECTS: ProjectItem[] = [
       "Tracks hands in 3D and models the temporal flow of gestures, with jitter debouncing for stable predictions.",
       "Translates gestures in real time into text and offline speech synthesis.",
     ],
-    stack: ["Python", "PyTorch", "OpenCV", "MediaPipe"],
+    stack: ["Python", "PyTorch", "OpenCV", "MediaPipe", "Scikit-Learn", "CustomTkinter", "pyttsx3"],
     githubUrl: "https://github.com/SenseiNSR/gesture_aid",
     flow: {
       title: "Real-Time Recognition Flow",
@@ -216,7 +216,7 @@ export const PROJECTS: ProjectItem[] = [
       "Sentiment analysis on customer feedback with NLP.",
       "Customer churn prediction to support retention decisions.",
     ],
-    stack: ["Python", "Streamlit", "OpenCV", "Scikit-Learn"],
+    stack: ["Python", "Streamlit", "OpenCV", "Scikit-Learn", "Pandas", "Plotly", "SQLite"],
     githubUrl: "https://github.com/SenseiNSR/Smart_retail",
     flow: {
       title: "Intelligence Modules",

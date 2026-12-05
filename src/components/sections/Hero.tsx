@@ -47,29 +47,38 @@ export function Hero() {
           className="relative z-10 space-y-7"
         >
           <m.div
-            initial={{ y: 10 }}
+            initial={false}
             animate={{ y: 0 }}
             transition={{ duration: 0.45, ease: "easeOut" }}
             className="titanium-node inline-flex items-center gap-2.5 rounded-full px-3.5 py-1.5"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-steel-400" />
             <span className="font-mono text-[11px] tracking-wider text-metallic-200 uppercase sm:text-xs">
-              {PROFILE.name} · {PROFILE.role}
+              {PROFILE.role} · {PROFILE.location.split(",")[0]}, India
             </span>
           </m.div>
 
           <div className="space-y-4">
             <m.h1
-              initial={{ y: 14 }}
+              initial={false}
               animate={{ y: 0 }}
               transition={{ duration: 0.5, delay: 0.05, ease: "easeOut" }}
-              className="metallic-text text-3xl font-semibold tracking-tight sm:text-5xl lg:text-[3.55rem] lg:leading-[1.07]"
+              className="metallic-text pb-1 text-[2.6rem] font-semibold leading-[1.05] tracking-tight sm:text-6xl lg:text-[4.4rem]"
             >
-              {PROFILE.headline}
+              {PROFILE.name}
             </m.h1>
 
             <m.p
-              initial={{ y: 14 }}
+              initial={false}
+              animate={{ y: 0 }}
+              transition={{ duration: 0.5, delay: 0.08, ease: "easeOut" }}
+              className="text-xl font-medium tracking-tight text-metallic-100 sm:text-2xl lg:text-[1.75rem] lg:leading-snug"
+            >
+              {PROFILE.headline}
+            </m.p>
+
+            <m.p
+              initial={false}
               animate={{ y: 0 }}
               transition={{ duration: 0.5, delay: 0.1, ease: "easeOut" }}
               className="max-w-2xl text-base leading-relaxed text-metallic-200 sm:text-lg"
@@ -79,7 +88,7 @@ export function Hero() {
           </div>
 
           <m.div
-            initial={{ y: 12 }}
+            initial={false}
             animate={{ y: 0 }}
             transition={{ duration: 0.45, delay: 0.15, ease: "easeOut" }}
             className="flex flex-wrap items-center gap-3 pt-1"
@@ -122,8 +131,8 @@ export function Hero() {
                 <Linkedin className="h-4 w-4" />
               </a>
               <a
-                href={`mailto:${PROFILE.email}`}
-                aria-label="Send Email"
+                href="#contact"
+                aria-label="Contact by email"
                 className="titanium-node rounded-xl p-2.5 text-metallic-200 transition-all hover:-translate-y-0.5 hover:border-white/30 hover:text-white"
               >
                 <Mail className="h-4 w-4" />
@@ -134,7 +143,7 @@ export function Hero() {
 
         {/* Right: Transparent Cutout Portrait Integrated into Titanium Studio Environment */}
         <m.div
-          initial={{ y: 18, scale: 0.98 }}
+          initial={false}
           animate={{ y: 0, scale: 1 }}
           transition={{ duration: 0.6, delay: 0.08, ease: "easeOut" }}
           style={
@@ -142,7 +151,7 @@ export function Hero() {
               ? { y: portraitY, scale: portraitScale, opacity: scrollOpacity }
               : undefined
           }
-          className="relative mx-auto w-full max-w-[340px] sm:max-w-[380px] lg:ml-auto lg:max-w-[420px]"
+          className="relative mx-auto w-full max-w-[340px] sm:max-w-[400px] lg:ml-auto lg:max-w-[460px]"
         >
           {/* Subtle directional studio rim lighting behind transparent silhouette */}
           <div
@@ -154,28 +163,43 @@ export function Hero() {
             }}
           />
 
-          <div className="metallic-surface relative rounded-[1.75rem] p-2.5 sm:p-3">
-            <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[1.25rem] border border-white/10">
-              <Image
-                src={PROFILE.portraitUrl}
-                alt={PROFILE.name}
-                width={PROFILE.portraitWidth}
-                height={PROFILE.portraitHeight}
-                priority
-                sizes="(max-width: 640px) 340px, (max-width: 1024px) 380px, 420px"
-                className="h-full w-full object-cover object-top"
-              />
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-graphite-950/45 via-transparent to-transparent"
-              />
-            </div>
-            <div className="glass-surface absolute -bottom-4 left-6 inline-flex items-center gap-2 rounded-xl px-3 py-2 sm:left-8">
-              <span className="h-1.5 w-1.5 rounded-full bg-steel-400" />
-              <span className="font-mono text-[11px] uppercase tracking-wider text-metallic-100">
-                B.Tech CSE · VIT Bhopal
-              </span>
-            </div>
+          {/* Studio rim light behind the cut-out */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -inset-6"
+            style={{
+              background:
+                "radial-gradient(ellipse 62% 60% at 52% 42%, rgba(226,232,240,0.20) 0%, rgba(242,193,78,0.07) 46%, transparent 74%)",
+            }}
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-[12%] bottom-[6%] top-[18%] rounded-full border border-white/[0.06]"
+          />
+
+          <div
+            className="relative aspect-[791/823] w-full"
+            style={{
+              maskImage: "linear-gradient(to top, transparent 0%, #000 16%, #000 100%)",
+              WebkitMaskImage: "linear-gradient(to top, transparent 0%, #000 16%, #000 100%)",
+            }}
+          >
+            <Image
+              src={PROFILE.portraitUrl}
+              alt={PROFILE.name}
+              width={PROFILE.portraitWidth}
+              height={PROFILE.portraitHeight}
+              priority
+              sizes="(max-width: 640px) 340px, (max-width: 1024px) 400px, 460px"
+              className="h-full w-full object-contain object-bottom drop-shadow-[0_24px_34px_rgba(0,0,0,0.5)]"
+            />
+          </div>
+
+          <div className="glass-surface absolute bottom-[8%] left-2 inline-flex items-center gap-2 rounded-xl px-3 py-2 sm:left-0">
+            <span className="h-1.5 w-1.5 rounded-full bg-steel-400" />
+            <span className="font-mono text-[11px] uppercase tracking-wider text-metallic-100">
+              B.Tech CSE · VIT Bhopal
+            </span>
           </div>
         </m.div>
       </div>

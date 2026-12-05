@@ -5,10 +5,10 @@ import { FileText, Menu, X } from "lucide-react";
 import { PROFILE } from "@/data/portfolio";
 
 const NAV_ITEMS = [
-  { id: "projects", label: "Projects", href: "#projects" },
-  { id: "capabilities", label: "Skills", href: "#capabilities" },
-  { id: "credentials", label: "Credentials", href: "#credentials" },
-  { id: "contact", label: "Contact", href: "#contact" },
+  { id: "projects", label: "Projects", href: "/#projects" },
+  { id: "capabilities", label: "Skills", href: "/#capabilities" },
+  { id: "credentials", label: "Credentials", href: "/#credentials" },
+  { id: "contact", label: "Contact", href: "/#contact" },
 ];
 
 export function Navbar() {
@@ -48,7 +48,7 @@ export function Navbar() {
       >
         <div className="flex items-center justify-between gap-3">
           <a
-            href="#"
+            href="/"
             className="flex shrink-0 items-center gap-2.5 text-sm font-medium tracking-tight text-metallic-100 transition-opacity hover:opacity-85"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}

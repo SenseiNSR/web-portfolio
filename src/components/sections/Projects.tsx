@@ -206,8 +206,8 @@ const ProjectVideoPreview = memo(function ProjectVideoPreview({
       }
       aria-label={
         showVideo
-          ? `Open ${project.title} demo video viewer`
-          : `Inspect ${project.title} screenshot`
+          ? `Live Preview — open ${project.title} demo video`
+          : `Preview — inspect ${project.title} screenshot`
       }
       className="relative block w-full overflow-hidden rounded-xl border border-white/15 bg-graphite-900 text-left transition-colors hover:border-white/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-steel-400"
     >
@@ -323,7 +323,9 @@ const ProjectCaseStudy = memo(function ProjectCaseStudy({
           </div>
 
           <h3 className="metallic-text text-3xl font-semibold tracking-tight sm:text-4xl lg:text-[2.6rem] lg:leading-[1.1]">
-            {project.title}
+            <a href={`/projects/${project.id}`} className="transition-opacity hover:opacity-80">
+              {project.title}
+            </a>
           </h3>
         </div>
 
@@ -437,6 +439,14 @@ const ProjectCaseStudy = memo(function ProjectCaseStudy({
           </div>
 
           <div className="flex flex-wrap items-center gap-2.5">
+            <a
+              href={`/projects/${project.id}`}
+              className="inline-flex items-center gap-2 rounded-xl border border-white/30 bg-metallic-100 px-4 py-2 text-xs font-semibold text-graphite-950 transition-all hover:-translate-y-0.5 hover:bg-white"
+            >
+              <span>Read case study</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </a>
+
             <button
               type="button"
               onClick={() => onOpenModal(project, "screenshots", 0)}

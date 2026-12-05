@@ -47,7 +47,7 @@ export function Hero() {
           className="relative z-10 space-y-7"
         >
           <m.div
-            initial={prefersReducedMotion ? false : { y: 10 }}
+            initial={{ y: 10 }}
             animate={{ y: 0 }}
             transition={{ duration: 0.45, ease: "easeOut" }}
             className="titanium-node inline-flex items-center gap-2.5 rounded-full px-3.5 py-1.5"
@@ -60,7 +60,7 @@ export function Hero() {
 
           <div className="space-y-4">
             <m.h1
-              initial={prefersReducedMotion ? false : { y: 14 }}
+              initial={{ y: 14 }}
               animate={{ y: 0 }}
               transition={{ duration: 0.5, delay: 0.05, ease: "easeOut" }}
               className="metallic-text text-3xl font-semibold tracking-tight sm:text-5xl lg:text-[3.55rem] lg:leading-[1.07]"
@@ -69,7 +69,7 @@ export function Hero() {
             </m.h1>
 
             <m.p
-              initial={prefersReducedMotion ? false : { y: 14 }}
+              initial={{ y: 14 }}
               animate={{ y: 0 }}
               transition={{ duration: 0.5, delay: 0.1, ease: "easeOut" }}
               className="max-w-2xl text-base leading-relaxed text-metallic-200 sm:text-lg"
@@ -79,7 +79,7 @@ export function Hero() {
           </div>
 
           <m.div
-            initial={prefersReducedMotion ? false : { y: 12 }}
+            initial={{ y: 12 }}
             animate={{ y: 0 }}
             transition={{ duration: 0.45, delay: 0.15, ease: "easeOut" }}
             className="flex flex-wrap items-center gap-3 pt-1"
@@ -134,7 +134,7 @@ export function Hero() {
 
         {/* Right: Transparent Cutout Portrait Integrated into Titanium Studio Environment */}
         <m.div
-          initial={prefersReducedMotion ? false : { y: 18, scale: 0.98 }}
+          initial={{ y: 18, scale: 0.98 }}
           animate={{ y: 0, scale: 1 }}
           transition={{ duration: 0.6, delay: 0.08, ease: "easeOut" }}
           style={

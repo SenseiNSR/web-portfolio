@@ -1,11 +1,10 @@
 "use client";
 
-import { m, useReducedMotion } from "framer-motion";
+import { m } from "framer-motion";
 import { FileText, Github, Linkedin, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { PROFILE } from "@/data/portfolio";
 
 export function Contact() {
-  const prefersReducedMotion = useReducedMotion();
 
   return (
     <footer
@@ -13,7 +12,7 @@ export function Contact() {
       className="mx-auto max-w-6xl scroll-mt-24 px-4 pb-16 pt-12 sm:px-6 sm:pb-24"
     >
       <m.div
-        initial={prefersReducedMotion ? false : { opacity: 0.9, y: 14 }}
+        initial={{ opacity: 0.9, y: 14 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.45, ease: "easeOut" }}

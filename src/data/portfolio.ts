@@ -160,7 +160,7 @@ export const PROJECTS: ProjectItem[] = [
     media: {
       screenshots: [
         {
-          src: "/images/projects/gesture-aid.png",
+          src: "/images/projects/gesture-aid.webp",
           alt: "Gesture-Aid real-time sign language recognition interface",
           width: 1024,
           height: 526,
@@ -196,7 +196,7 @@ export const PROJECTS: ProjectItem[] = [
     media: {
       screenshots: [
         {
-          src: "/images/projects/athenaeum.png",
+          src: "/images/projects/athenaeum.webp",
           alt: "Athenaeum library management analytics dashboard",
           width: 1024,
           height: 466,
@@ -232,7 +232,7 @@ export const PROJECTS: ProjectItem[] = [
     media: {
       screenshots: [
         {
-          src: "/images/projects/smart-retail.png",
+          src: "/images/projects/smart-retail.webp",
           alt: "Smart Retail AI dashboard",
           width: 1024,
           height: 465,
@@ -333,7 +333,7 @@ export const CAPABILITY_DOMAINS: CapabilityDomain[] = [
     title: "Data & Databases",
     description:
       "Designing database-driven applications and turning stored records into dashboards and insight.",
-    technologies: ["MongoDB", "SQL", "SQLite3", "Data analysis", "Java"],
+    technologies: ["MongoDB", "SQL", "SQLite3", "Data analysis"],
     diagram: {
       kind: "layers",
       title: "Data Stack",
@@ -384,7 +384,7 @@ export const CERTIFICATIONS: { title: string; issuer: string; url?: string }[] =
   },
   {
     title: "Python Essentials",
-    issuer: "Vityarthi",
+    issuer: "Python fundamentals · Data structures · OOP",
   },
 ];
 

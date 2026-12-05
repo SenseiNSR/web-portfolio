@@ -305,7 +305,7 @@ const ProjectCaseStudy = memo(function ProjectCaseStudy({
     >
       {/* Case Study Editorial Header */}
       <m.div
-        initial={prefersReducedMotion ? false : { opacity: 0.9, y: 16 }}
+        initial={{ opacity: 0.9, y: 16 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.45, ease: "easeOut" }}
@@ -409,7 +409,7 @@ const ProjectCaseStudy = memo(function ProjectCaseStudy({
           {project.highlights.map((bullet, bIdx) => (
             <m.li
               key={bullet}
-              initial={prefersReducedMotion ? false : { opacity: 0.9, y: 8 }}
+              initial={{ opacity: 0.9, y: 8 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{

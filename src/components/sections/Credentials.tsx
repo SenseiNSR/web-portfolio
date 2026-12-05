@@ -1,6 +1,6 @@
 "use client";
 
-import { m, useReducedMotion } from "framer-motion";
+import { m } from "framer-motion";
 import { Award, ExternalLink, GraduationCap, Sparkles, Trophy } from "lucide-react";
 import {
   ACHIEVEMENTS,
@@ -20,10 +20,9 @@ function Row({
   delay: number;
   children: React.ReactNode;
 }) {
-  const prefersReducedMotion = useReducedMotion();
   return (
     <m.div
-      initial={prefersReducedMotion ? false : { opacity: 0.9, y: 12 }}
+      initial={{ opacity: 0.9, y: 12 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.4, delay, ease: "easeOut" }}

@@ -4,565 +4,478 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nahar Singh Rana | Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    
-    <!-- Fonts: Playfair Display for headings, Roboto for body -->
+    <meta name="description" content="Nahar Singh Rana — Computer Science & Engineering student building AI/ML systems and full-stack software.">
+    <meta name="theme-color" content="#0c0c0d">
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 
-    <div class="main-wrapper">
-        <div class="portfolio-container">
-            <!-- Navigation -->
-            <nav class="navbar" style="display: flex; justify-content: space-between; align-items: center; padding: 20px 0;">
-                <div class="logo">
-                    <a href="#" style="display: flex; align-items: center;">
-                        <img src="portfolio-logo-transparent.png" alt="NSR Logo" class="main-logo-img" style="height: 40px; width: auto; object-fit: contain;">
-                    </a>
-                </div>
-                
-                <ul class="nav-links" style="display: flex; gap: 30px; list-style: none; margin: 0; padding: 0;">
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#skills" class="nav-link">My Skills</a></li>
-                    <li><a href="#portfolio" class="nav-link">Projects</a></li>
-                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
-                    <li><a href="#contact" class="nav-link">Contact Me</a></li>
-                </ul>
+    <div class="progress" aria-hidden="true"></div>
+    <div class="spotlight" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="Nahar Singh Rana, home">
+                <img src="logo.svg" alt="" width="26" height="26">
+                <span>Nahar Singh Rana</span>
+            </a>
+            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav" id="nav">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
             </nav>
+        </div>
+    </header>
 
-            <!-- Hero Section -->
-            <header class="hero">
-                <div class="hero-content">
-                    <p class="hero-intro"><span class="hero-name">Nahar Singh Rana</span></p>
-                    <h2 class="hero-role">Computer Science & Engineering<br>AI/ML & Software Development</h2>
-                    <a href="nsr_resume_updated.docx" class="btn contact-btn" download>Download Resume</a>
-                </div>
-                
-                <div class="hero-image-placeholder">
-                    <img src="profile.jpg" alt="Profile" style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-                </div>
+    <main id="top">
 
-                <div class="hero-socials">
-                    <a href="https://www.linkedin.com/in/nahar-singh-rana-985026342" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="mailto:naharsinghranas@gmail.com"><i class="fas fa-envelope"></i></a>
-                    <a href="https://github.com/SenseiNSR" target="_blank"><i class="fab fa-github"></i></a>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container hero-inner">
+                <div>
+                    <p class="eyebrow reveal"><span class="dot"></span>B.Tech CSE · VIT Bhopal</p>
+                    <h1 class="reveal">Nahar Singh Rana</h1>
+                    <p class="hero-lead reveal">
+                        I build <span class="rotator" data-words="AI/ML systems|computer vision apps|full-stack web apps|security tooling">AI/ML systems</span><br>
+                        — practical, scalable software that solves real problems.
+                    </p>
+                    <div class="hero-actions reveal">
+                        <a href="#projects" class="btn btn-primary magnetic">View projects</a>
+                        <a href="nsr_resume_updated.docx" class="btn btn-secondary magnetic" download>
+                            <i class="fas fa-arrow-down"></i> Resume
+                        </a>
+                        <div class="socials">
+                            <a href="https://github.com/SenseiNSR" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/nahar-singh-rana-985026342" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="mailto:naharsinghranas@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="stats reveal">
+                        <div class="stat"><strong data-count="4">0</strong><span>Projects shipped</span></div>
+                        <div class="stat"><strong data-count="4">0</strong><span>Certifications</span></div>
+                        <div class="stat"><strong data-count="91.4" data-decimals="1" data-suffix="%">0</strong><span>Best model accuracy</span></div>
+                    </div>
                 </div>
-            </header>
+                <div class="portrait reveal" data-tilt>
+                    <img src="profile.jpg" alt="Portrait of Nahar Singh Rana">
+                </div>
+            </div>
+        </section>
 
-            <!-- About Section -->
-            <section id="about" class="section about-section">
-                <h2 class="section-title center">About</h2>
-                <div class="about-content">
-                    <div class="about-line"></div>
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="container section-grid">
+                <p class="section-label">About</p>
+                <div class="prose reveal">
                     <p>
-                        Computer Science and Engineering B.Tech student with hands-on experience in software development, full-stack web development, and applied machine learning. Proficient in Python, Java, JavaScript, and React.js, with project experience spanning computer vision, data analysis, and database-driven applications. Strong foundation in data structures, algorithms, and problem-solving, with an interest in building practical, scalable software and AI solutions.
+                        I'm a <strong>Computer Science and Engineering</strong> student with hands-on experience in
+                        software development, full-stack web development and applied machine learning.
+                    </p>
+                    <p>
+                        I work mostly in <strong>Python, Java, JavaScript and React</strong>, with projects spanning
+                        computer vision, intrusion detection, data analysis and database-driven applications. I care about
+                        strong fundamentals — data structures, algorithms and clean problem-solving — and about building
+                        things people actually use.
                     </p>
                 </div>
-            </section>
-
-            <!-- Skills Section -->
-            <section id="skills" class="section skills-section">
-                <h2 class="section-title center">My Skills</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <i class="fab fa-python skill-icon" style="color: #3776AB;"></i>
-                        <p>Python</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fab fa-java skill-icon" style="color: #f89820;"></i>
-                        <p>Java</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fab fa-js skill-icon" style="color: #F7DF1E;"></i>
-                        <p>JavaScript</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fab fa-react skill-icon" style="color: #61DAFB;"></i>
-                        <p>React.js</p>
-                    </div>
-
-                    <div class="skill-card">
-                        <i class="fas fa-brain skill-icon" style="color: #fff;"></i>
-                        <p>AI / ML</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-fire skill-icon" style="color: #EE4C2C;"></i>
-                        <p>PyTorch & Scikit-Learn</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-eye skill-icon" style="color: #9ea0a5;"></i>
-                        <p>Computer Vision & OpenCV</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-hand-paper skill-icon" style="color: #0097A7;"></i>
-                        <p>MediaPipe</p>
-                    </div>
-
-                    <div class="skill-card">
-                        <i class="fab fa-html5 skill-icon" style="color: #E34F26;"></i>
-                        <p>HTML & CSS</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-flask skill-icon" style="color: #f2f2f2;"></i>
-                        <p>Flask</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-chart-bar skill-icon" style="color: #FF4B4B;"></i>
-                        <p>Streamlit</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-database skill-icon" style="color: #47A248;"></i>
-                        <p>MongoDB / SQL / SQLite3</p>
-                    </div>
-                </div>
-                
-                <div class="dots-decorator">
-                    <div class="dot-grid"></div>
-                </div>
-            </section>
-
-            <!-- Portfolio Section (Projects) -->
-            
-<section id="portfolio" class="section portfolio-section">
-    <div class="portfolio-header-new" style="text-align: center; margin-bottom: 40px;">
-        <h2 class="section-title center" style="margin-bottom: 10px;">Projects</h2>
-        <p style="color: var(--text-secondary); font-size: 16px;">A selection of projects I've built, explored, and shipped.</p>
-    </div>
-    
-    <div class="portfolio-grid-new">
-        
-                <!-- SENTINEL-X -->
-        <div class="project-card expandable-card" tabindex="0" role="button" aria-expanded="false">
-            <div class="project-preview gallery-item" tabindex="0" data-src="sentinel-x.svg">
-                <img src="sentinel-x.svg" alt="Sentinel-X SOC Dashboard" class="preview-img">
-                <div class="preview-overlay"><span>View Preview &#x2197;</span></div>
             </div>
-            <div class="project-content">
-                <h3 class="project-title"><img src="logo-sentinel-x.svg" alt="Sentinel-X Logo" class="project-logo"> SENTINEL-X</h3>
-                <h4 class="project-subtitle">Real-Time MQTT Intrusion Detection &amp; Adaptive Defense</h4>
-                <p class="project-description">End-to-end research prototype that replays the MQTTEEB-D IoT security dataset (222,813 samples) as a live packet stream, classifies six MQTT/TCP traffic classes, scores threat risk, and recommends simulated defensive responses on a real-time SOC dashboard.</p>
-                <div class="tech-tags">
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">FastAPI</span>
-                    <span class="tech-tag">Scikit-Learn</span>
-                    <span class="tech-tag">TensorFlow/Keras</span>
-                    <span class="tech-tag">Next.js</span>
-                    <span class="tech-tag">React</span>
-                    <span class="tech-tag">Tailwind CSS</span>
-                    <span class="tech-tag">Recharts</span>
-                    <span class="tech-tag">WebSockets</span>
-                    <span class="tech-tag">SQLite</span>
-                    <span class="tech-tag">Docker</span>
-                </div>
-                <div class="project-actions">
-                    <div class="expand-indicator action-link" style="cursor: pointer;">View Project Details &darr;</div>
-                </div>
+        </section>
 
-                <!-- Expanded Details (hidden by default) -->
-                <div class="expandable-details">
-                    <div class="expandable-content" style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
-                        <p class="expandable-desc" style="font-size: 14px; color: var(--text-secondary); margin-bottom: 20px; line-height: 1.6;">End-to-end research prototype that replays the MQTTEEB-D IoT security dataset (222,813 samples) as a live packet stream, classifies six MQTT/TCP traffic classes (including brute-force, DoS, flood, SlowITe and malformed-payload attacks), scores threat risk, and recommends simulated defensive responses on a real-time SOC dashboard.</p>
-                        
-                        <div class="expandable-layout" style="display: flex; gap: 20px; flex-wrap: wrap;">
-                            <div class="expandable-left" style="flex: 1; min-width: 200px;">
-                                <h4 style="font-size: 15px; margin-bottom: 10px;">Key Features</h4>
-                                <ul style="list-style: none; padding: 0; font-size: 13px; color: var(--text-secondary); line-height: 1.8;">
-                                    <li>&#8226; Zero target-leakage ML pipeline</li>
-                                    <li>&#8226; Benchmarked Decision Tree, Random Forest, HistGradientBoosting &amp; GRU (best: 91.4% test accuracy, ~84% macro F1)</li>
-                                    <li>&#8226; Dataset replay engine with speed control &amp; attack filtering</li>
-                                    <li>&#8226; Explainable 0&ndash;100 risk scoring</li>
-                                    <li>&#8226; Q-learning adaptive defense agent (simulated mitigation)</li>
-                                    <li>&#8226; Live WebSocket SOC dashboard</li>
-                                </ul>
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <div class="container section-grid">
+                <p class="section-label">Skills</p>
+                <div>
+                    <p class="section-intro">Hover a skill to see where I've used it.</p>
+                    <div class="skill-groups reveal-stagger">
+                        <div class="skill-group">
+                            <h3>Languages</h3>
+                            <div class="tags">
+                                <span class="tag" data-skill="python">Python</span>
+                                <span class="tag" data-skill="java">Java</span>
+                                <span class="tag" data-skill="javascript">JavaScript</span>
+                                <span class="tag" data-skill="sql">SQL</span>
+                                <span class="tag" data-skill="html">HTML &amp; CSS</span>
                             </div>
-                            <div class="expandable-right" style="flex: 1.5; min-width: 250px;">
-                                <h4 style="font-size: 15px; margin-bottom: 10px;">Project Screenshots</h4>
-                                <div class="screenshot-gallery" style="display: flex; gap: 10px;">
-                                    <div class="gallery-item" tabindex="0" data-src="sentinel-x.svg" style="flex: 1; border-radius: 4px; overflow: hidden; cursor: zoom-in; position: relative;">
-                                        <img src="sentinel-x.svg" alt="Sentinel-X SOC Screenshot" style="width: 100%; height: auto; display: block;">
-                                        <div class="gallery-overlay" style="position: absolute; top:0; left:0; right:0; bottom:0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s;"><i class="fas fa-expand"></i></div>
-                                    </div>
+                        </div>
+                        <div class="skill-group">
+                            <h3>AI / Machine Learning</h3>
+                            <div class="tags">
+                                <span class="tag" data-skill="pytorch">PyTorch</span>
+                                <span class="tag" data-skill="tensorflow">TensorFlow / Keras</span>
+                                <span class="tag" data-skill="sklearn">Scikit-Learn</span>
+                                <span class="tag" data-skill="opencv">OpenCV</span>
+                                <span class="tag" data-skill="mediapipe">MediaPipe</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Web &amp; Backend</h3>
+                            <div class="tags">
+                                <span class="tag" data-skill="react">React.js</span>
+                                <span class="tag" data-skill="nextjs">Next.js</span>
+                                <span class="tag" data-skill="flask">Flask</span>
+                                <span class="tag" data-skill="fastapi">FastAPI</span>
+                                <span class="tag" data-skill="streamlit">Streamlit</span>
+                                <span class="tag" data-skill="tailwind">Tailwind CSS</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Data &amp; Tools</h3>
+                            <div class="tags">
+                                <span class="tag" data-skill="mongodb">MongoDB</span>
+                                <span class="tag" data-skill="sqlite">SQLite</span>
+                                <span class="tag" data-skill="docker">Docker</span>
+                                <span class="tag" data-skill="websockets">WebSockets</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="container section-grid">
+                <p class="section-label">Projects</p>
+                <div>
+                    <h2 class="section-title">Selected work</h2>
+                    <p class="section-intro">A few things I've designed, built and shipped.</p>
+
+                    <div class="filters" role="tablist" aria-label="Filter projects">
+                        <button class="filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+                        <button class="filter" data-filter="ai" role="tab" aria-selected="false">AI / ML</button>
+                        <button class="filter" data-filter="web" role="tab" aria-selected="false">Web</button>
+                        <button class="filter" data-filter="security" role="tab" aria-selected="false">Security</button>
+                    </div>
+
+                    <div class="projects">
+
+                        <!-- Sentinel-X -->
+                        <article class="project glow reveal" data-category="ai security web">
+                            <button class="project-media" data-src="sentinel-x.svg" aria-label="Enlarge Sentinel-X screenshot">
+                                <img src="sentinel-x.svg" alt="Sentinel-X SOC dashboard" loading="lazy">
+                            </button>
+                            <div class="project-body">
+                                <p class="project-meta">Security · Machine learning</p>
+                                <h3>Sentinel-X</h3>
+                                <p class="project-desc">
+                                    Real-time MQTT intrusion detection and adaptive defense. Replays 222,813 IoT traffic
+                                    samples as a live stream, classifies six traffic classes, scores threat risk and
+                                    recommends responses on a live SOC dashboard.
+                                </p>
+                                <div class="tags">
+                                    <span class="tag" data-skill="python">Python</span>
+                                    <span class="tag" data-skill="fastapi">FastAPI</span>
+                                    <span class="tag" data-skill="sklearn">Scikit-Learn</span>
+                                    <span class="tag" data-skill="tensorflow">TensorFlow</span>
+                                    <span class="tag" data-skill="nextjs">Next.js</span>
+                                    <span class="tag" data-skill="tailwind">Tailwind</span>
+                                    <span class="tag" data-skill="websockets">WebSockets</span>
+                                    <span class="tag" data-skill="sqlite">SQLite</span>
+                                    <span class="tag" data-skill="docker">Docker</span>
+                                </div>
+                                <details class="project-details">
+                                    <summary>Key features</summary>
+                                    <ul>
+                                        <li>Zero target-leakage ML pipeline</li>
+                                        <li>Benchmarked Decision Tree, Random Forest, HistGradientBoosting and GRU — best 91.4% accuracy, ~84% macro F1</li>
+                                        <li>Replay engine with speed control and attack filtering</li>
+                                        <li>Explainable 0–100 risk scoring</li>
+                                        <li>Q-learning adaptive defense agent (simulated mitigation)</li>
+                                        <li>Live WebSocket SOC dashboard</li>
+                                    </ul>
+                                </details>
+                                <div class="project-links">
+                                    <span class="status">Research prototype</span>
                                 </div>
                             </div>
-                        </div>
-                        
-                        <div class="expandable-footer" style="margin-top: 20px; padding-top: 15px; border-top: 1px solid rgba(255, 255, 255, 0.1); display: flex; justify-content: space-between; align-items: center;">
-                            <span class="status-indicator"><span class="status-dot"></span> Research Prototype</span>
-                            <div class="collapse-indicator action-link" tabindex="0" role="button" style="cursor: pointer;">Hide Project Details &uarr;</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+                        </article>
 
-                <!-- GESTURE-AID -->
-        <div class="project-card expandable-card" tabindex="0" role="button" aria-expanded="false">
-            <div class="project-preview gallery-item" tabindex="0" data-src="gesture-aid.png">
-                <img src="gesture-aid.png" alt="Gesture Aid Dashboard" class="preview-img">
-                <div class="preview-overlay"><span>View Preview &#x2197;</span></div>
-            </div>
-            <div class="project-content">
-                <h3 class="project-title"><img src="logo-gesture-aid.png" alt="Gesture Aid Logo" class="project-logo"> GESTURE-AID</h3>
-                <h4 class="project-subtitle">Sign Language Recognition</h4>
-                <p class="project-description">Real-time AI sign-language translator that uses 3D hand tracking and temporal neural networks to translate dynamic gestures into text and speech.</p>
-                <div class="tech-tags">
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">PyTorch</span>
-                    <span class="tech-tag">OpenCV</span>
-                    <span class="tech-tag">MediaPipe</span>
-                </div>
-                <div class="project-actions">
-                    <div class="expand-indicator action-link" style="cursor: pointer;">View Project Details &darr;</div>
-                </div>
-
-                <!-- Expanded Details (hidden by default) -->
-                <div class="expandable-details">
-                    <div class="expandable-content" style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
-                        <p class="expandable-desc" style="font-size: 14px; color: var(--text-secondary); margin-bottom: 20px; line-height: 1.6;">Real-time AI sign-language translator that uses 3D hand tracking and temporal neural networks to translate dynamic gestures into text and speech. Hand-gesture sequences were collected and used as training data to develop and train the machine-learning model for gesture recognition and classification.</p>
-                        
-                        <div class="expandable-layout" style="display: flex; gap: 20px; flex-wrap: wrap;">
-                            <div class="expandable-left" style="flex: 1; min-width: 200px;">
-                                <h4 style="font-size: 15px; margin-bottom: 10px;">Key Features</h4>
-                                <ul style="list-style: none; padding: 0; font-size: 13px; color: var(--text-secondary); line-height: 1.8;">
-                                    <li>&#8226; Real-time translation</li>
-                                    <li>&#8226; 3D hand tracking</li>
-                                    <li>&#8226; Temporal gesture flow</li>
-                                    <li>&#8226; Jitter debouncing</li>
-                                    <li>&#8226; Offline speech synthesis</li>
-                                </ul>
-                            </div>
-                            <div class="expandable-right" style="flex: 1.5; min-width: 250px;">
-                                <h4 style="font-size: 15px; margin-bottom: 10px;">Project Screenshots</h4>
-                                <div class="screenshot-gallery" style="display: flex; gap: 10px;">
-                                    <div class="gallery-item" tabindex="0" data-src="gesture-aid.png" style="flex: 1; border-radius: 4px; overflow: hidden; cursor: zoom-in; position: relative;">
-                                        <img src="gesture-aid.png" alt="Gesture Aid Screenshot" style="width: 100%; height: auto; display: block;">
-                                        <div class="gallery-overlay" style="position: absolute; top:0; left:0; right:0; bottom:0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s;"><i class="fas fa-expand"></i></div>
-                                    </div>
+                        <!-- Gesture-Aid -->
+                        <article class="project glow reveal" data-category="ai">
+                            <button class="project-media" data-src="gesture-aid.png" aria-label="Enlarge Gesture-Aid screenshot">
+                                <img src="gesture-aid.png" alt="Gesture-Aid sign language recognition" loading="lazy">
+                            </button>
+                            <div class="project-body">
+                                <p class="project-meta">Computer vision</p>
+                                <h3>Gesture-Aid</h3>
+                                <p class="project-desc">
+                                    Real-time sign-language translator using 3D hand tracking and temporal neural networks
+                                    to turn dynamic gestures into text and speech. Trained on a self-collected gesture
+                                    dataset.
+                                </p>
+                                <div class="tags">
+                                    <span class="tag" data-skill="python">Python</span>
+                                    <span class="tag" data-skill="pytorch">PyTorch</span>
+                                    <span class="tag" data-skill="opencv">OpenCV</span>
+                                    <span class="tag" data-skill="mediapipe">MediaPipe</span>
+                                </div>
+                                <details class="project-details">
+                                    <summary>Key features</summary>
+                                    <ul>
+                                        <li>Real-time translation</li>
+                                        <li>3D hand tracking</li>
+                                        <li>Temporal gesture modelling</li>
+                                        <li>Jitter debouncing</li>
+                                        <li>Offline speech synthesis</li>
+                                    </ul>
+                                </details>
+                                <div class="project-links">
+                                    <a href="https://github.com/SenseiNSR/gesture_aid" target="_blank" rel="noopener" class="link-arrow">Source code <i class="fas fa-arrow-up-right-from-square"></i></a>
                                 </div>
                             </div>
-                        </div>
-                        
-                        <div class="expandable-footer" style="margin-top: 20px; padding-top: 15px; border-top: 1px solid rgba(255, 255, 255, 0.1); display: flex; justify-content: space-between; align-items: center;">
-                            <a href="https://github.com/SenseiNSR/gesture_aid" target="_blank" class="action-link" style="color: var(--accent-color);">View Source Code &rarr;</a>
-                            <div class="collapse-indicator action-link" tabindex="0" role="button" style="cursor: pointer;">Hide Project Details &uarr;</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+                        </article>
 
-<!-- Athenaeum -->
-        <div class="project-card expandable-card" tabindex="0" role="button" aria-expanded="false">
-            <div class="project-preview gallery-item" tabindex="0" data-src="athenaeum.png">
-                <img src="athenaeum.png" alt="Athenaeum Library Management System" class="preview-img">
-                <div class="preview-overlay"><span>View Preview &#x2197;</span></div>
-            </div>
-            <div class="project-content">
-                <h3 class="project-title"><img src="logo-athenaeum.png" alt="Athenaeum Logo" class="project-logo"> ATHENAEUM</h3>
-                <h4 class="project-subtitle">Library Management System</h4>
-                <p class="project-description">Web-based Library Management System designed to streamline book cataloging, member management, and library circulation through an interactive application.</p>
-                <div class="tech-tags">
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">Flask</span>
-                    <span class="tech-tag">SQLite3</span>
-                    <span class="tech-tag">JavaScript</span>
-                </div>
-                
-                <div class="project-actions">
-                    <div class="expand-indicator action-link" style="cursor: pointer;">View Project Details &darr;</div>
-                </div>
-
-                <!-- Expanded Details (hidden by default) -->
-                <div class="expandable-details">
-                    <div class="expandable-content" style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
-                        <p class="expandable-desc" style="font-size: 14px; color: var(--text-secondary); margin-bottom: 20px; line-height: 1.6;">Web-based Library Management System built with Python, Flask, SQLite3, and JavaScript to streamline book cataloging, member management, and library circulation. The system provides an interactive analytics dashboard, organized book catalog, member management, and issue/return workflows through a clean, responsive interface.</p>
-                        
-                        <div class="expandable-layout" style="display: flex; gap: 20px; flex-wrap: wrap;">
-                            <div class="expandable-left" style="flex: 1; min-width: 200px;">
-                                <h4 style="font-size: 15px; margin-bottom: 10px;">Key Features</h4>
-                                <ul style="list-style: none; padding: 0; font-size: 13px; color: var(--text-secondary); line-height: 1.8;">
-                                    <li>&#8226; Book catalog</li>
-                                    <li>&#8226; Member management</li>
-                                    <li>&#8226; Circulation tracking</li>
-                                    <li>&#8226; Analytics dashboard</li>
-                                    <li>&#8226; Issue/return workflows</li>
-                                </ul>
-                            </div>
-                            <div class="expandable-right" style="flex: 1.5; min-width: 250px;">
-                                <h4 style="font-size: 15px; margin-bottom: 10px;">Project Screenshots</h4>
-                                <div class="screenshot-gallery" style="display: flex; gap: 10px;">
-                                    <div class="gallery-item" tabindex="0" data-src="athenaeum.png" style="flex: 1; border-radius: 4px; overflow: hidden; cursor: zoom-in; position: relative;">
-                                        <img src="athenaeum.png" alt="Athenaeum Screenshot 1" style="width: 100%; height: auto; display: block;">
-                                        <div class="gallery-overlay" style="position: absolute; top:0; left:0; right:0; bottom:0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s;"><i class="fas fa-expand"></i></div>
-                                    </div>
+                        <!-- Athenaeum -->
+                        <article class="project glow reveal" data-category="web">
+                            <button class="project-media" data-src="athenaeum.png" aria-label="Enlarge Athenaeum screenshot">
+                                <img src="athenaeum.png" alt="Athenaeum library management dashboard" loading="lazy">
+                            </button>
+                            <div class="project-body">
+                                <p class="project-meta">Full-stack web app</p>
+                                <h3>Athenaeum</h3>
+                                <p class="project-desc">
+                                    Library management system that streamlines cataloguing, member management and
+                                    circulation, with an analytics dashboard and issue/return workflows.
+                                </p>
+                                <div class="tags">
+                                    <span class="tag" data-skill="python">Python</span>
+                                    <span class="tag" data-skill="flask">Flask</span>
+                                    <span class="tag" data-skill="sqlite">SQLite</span>
+                                    <span class="tag" data-skill="javascript">JavaScript</span>
+                                </div>
+                                <details class="project-details">
+                                    <summary>Key features</summary>
+                                    <ul>
+                                        <li>Book catalogue</li>
+                                        <li>Member management</li>
+                                        <li>Circulation tracking</li>
+                                        <li>Analytics dashboard</li>
+                                        <li>Issue / return workflows</li>
+                                    </ul>
+                                </details>
+                                <div class="project-links">
+                                    <a href="https://github.com/SenseiNSR/Library_management-" target="_blank" rel="noopener" class="link-arrow">Source code <i class="fas fa-arrow-up-right-from-square"></i></a>
                                 </div>
                             </div>
-                        </div>
-                        
-                        <div class="expandable-footer" style="margin-top: 20px; padding-top: 15px; border-top: 1px solid rgba(255, 255, 255, 0.1); display: flex; justify-content: space-between; align-items: center;">
-                            <a href="https://github.com/SenseiNSR/Library_management-" target="_blank" class="action-link" style="color: var(--accent-color);">View Source Code &rarr;</a>
-                            <div class="collapse-indicator action-link" tabindex="0" role="button" style="cursor: pointer;">Hide Project Details &uarr;</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+                        </article>
 
-                <!-- Smart Retail AI -->
-        <div class="project-card expandable-card" tabindex="0" role="button" aria-expanded="false">
-            <div class="project-preview gallery-item" tabindex="0" data-src="smart-retail.png">
-                <img src="smart-retail.png" alt="Smart Retail Dashboard" class="preview-img">
-                <div class="preview-overlay"><span>View Preview &#x2197;</span></div>
-            </div>
-            <div class="project-content">
-                <h3 class="project-title"><img src="logo-smart-retail.png" alt="Smart Retail Logo" class="project-logo"> SMART RETAIL AI</h3>
-                <h4 class="project-subtitle">AI/ML Application</h4>
-                <p class="project-description">Modular AI/ML application simulating the intelligence layer of a modern automated retail store, combining Computer Vision, NLP, and Predictive Analytics.</p>
-                <div class="tech-tags">
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">Streamlit</span>
-                    <span class="tech-tag">OpenCV</span>
-                    <span class="tech-tag">Scikit-Learn</span>
-                </div>
-                <div class="project-actions">
-                    <div class="expand-indicator action-link" style="cursor: pointer;">View Project Details &darr;</div>
-                </div>
-
-                <!-- Expanded Details (hidden by default) -->
-                <div class="expandable-details">
-                    <div class="expandable-content" style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
-                        <p class="expandable-desc" style="font-size: 14px; color: var(--text-secondary); margin-bottom: 20px; line-height: 1.6;">Modular AI/ML application simulating the intelligence layer of a modern automated retail store. Combines Computer Vision, Natural Language Processing (NLP), and Predictive Analytics into an interactive dashboard to automate retail operations, personalize customer experiences, and forecast customer churn.</p>
-                        
-                        <div class="expandable-layout" style="display: flex; gap: 20px; flex-wrap: wrap;">
-                            <div class="expandable-left" style="flex: 1; min-width: 200px;">
-                                <h4 style="font-size: 15px; margin-bottom: 10px;">Key Features</h4>
-                                <ul style="list-style: none; padding: 0; font-size: 13px; color: var(--text-secondary); line-height: 1.8;">
-                                    <li>&#8226; Product image classification</li>
-                                    <li>&#8226; Customer face recognition</li>
-                                    <li>&#8226; Sentiment analysis</li>
-                                    <li>&#8226; Customer churn prediction</li>
-                                </ul>
-                            </div>
-                            <div class="expandable-right" style="flex: 1.5; min-width: 250px;">
-                                <h4 style="font-size: 15px; margin-bottom: 10px;">Project Screenshots</h4>
-                                <div class="screenshot-gallery" style="display: flex; gap: 10px;">
-                                    <div class="gallery-item" tabindex="0" data-src="smart-retail.png" style="flex: 1; border-radius: 4px; overflow: hidden; cursor: zoom-in; position: relative;">
-                                        <img src="smart-retail.png" alt="Smart Retail Screenshot" style="width: 100%; height: auto; display: block;">
-                                        <div class="gallery-overlay" style="position: absolute; top:0; left:0; right:0; bottom:0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s;"><i class="fas fa-expand"></i></div>
-                                    </div>
+                        <!-- Smart Retail AI -->
+                        <article class="project glow reveal" data-category="ai web">
+                            <button class="project-media" data-src="smart-retail.png" aria-label="Enlarge Smart Retail AI screenshot">
+                                <img src="smart-retail.png" alt="Smart Retail AI dashboard" loading="lazy">
+                            </button>
+                            <div class="project-body">
+                                <p class="project-meta">AI / ML application</p>
+                                <h3>Smart Retail AI</h3>
+                                <p class="project-desc">
+                                    Modular application simulating the intelligence layer of an automated retail store —
+                                    combining computer vision, NLP and predictive analytics in one dashboard.
+                                </p>
+                                <div class="tags">
+                                    <span class="tag" data-skill="python">Python</span>
+                                    <span class="tag" data-skill="streamlit">Streamlit</span>
+                                    <span class="tag" data-skill="opencv">OpenCV</span>
+                                    <span class="tag" data-skill="sklearn">Scikit-Learn</span>
+                                </div>
+                                <details class="project-details">
+                                    <summary>Key features</summary>
+                                    <ul>
+                                        <li>Product image classification</li>
+                                        <li>Customer face recognition</li>
+                                        <li>Sentiment analysis</li>
+                                        <li>Customer churn prediction</li>
+                                    </ul>
+                                </details>
+                                <div class="project-links">
+                                    <a href="https://github.com/SenseiNSR/Smart_retail" target="_blank" rel="noopener" class="link-arrow">Source code <i class="fas fa-arrow-up-right-from-square"></i></a>
                                 </div>
                             </div>
-                        </div>
-                        
-                        <div class="expandable-footer" style="margin-top: 20px; padding-top: 15px; border-top: 1px solid rgba(255, 255, 255, 0.1); display: flex; justify-content: space-between; align-items: center;">
-                            <a href="https://github.com/SenseiNSR/Smart_retail" target="_blank" class="action-link" style="color: var(--accent-color);">View Source Code &rarr;</a>
-                            <div class="collapse-indicator action-link" tabindex="0" role="button" style="cursor: pointer;">Hide Project Details &uarr;</div>
-                        </div>
+                        </article>
+
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
 
-
-
-    </div>
-</section>
-
-
-
-            <!-- Testimonial (Certifications) -->
-            <section id="certifications" class="section testimonial-section">
-                <div class="dots-decorator left-dots">
-                    <div class="dot-grid small"></div>
-                </div>
-                <h2 class="section-title center">Certifications</h2>
-                <div class="testimonial-container">
-                    <div class="testimonial-content">
-                        
-                        <div class="cert-list">
-                            <div class="cert-item">
-                                <div class="about-line"></div>
-                                <h4>1. The Bits and Bytes of Computer Networking <a href="https://www.coursera.org/account/accomplishments/records/3U4SD3WAN1LU" target="_blank"><i class="fas fa-external-link-alt"></i></a></h4>
-                                <p class="quote">Coursera / Google IT Support Professional Certificate — TCP/IP, OSI models, network layers, and communication fundamentals.</p>
-                            </div>
-                            
-                            <div class="cert-item">
-                                <div class="about-line"></div>
-                                <h4>2. Programming in Java</h4>
-                                <p class="quote">Core Java, OOP, exception handling, file I/O, Collections Framework, multithreading, and Stream API.</p>
-                            </div>
-                            
-                            <div class="cert-item">
-                                <div class="about-line"></div>
-                                <h4>3. Python Essentials</h4>
-                                <p class="quote">Python fundamentals, data types, control flow, functions, data structures, exception handling, and object-oriented programming.</p>
-                            </div>
-
-                            <div class="cert-item">
-                                <div class="about-line"></div>
-                                <h4>4. Google IT Support <a href="https://www.credly.com/badges/9366a8f5-646c-48aa-bb1f-978a7176886a/public_url" target="_blank"><i class="fas fa-external-link-alt"></i></a></h4>
-                                <p class="quote">IT support, troubleshooting, networking, operating systems, system administration, cybersecurity, and technical support.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            
-<!-- Education / Experience Section -->
-            <section class="section experience-section">
-                <h2 class="section-title center">Education</h2>
-                <div class="timeline">
-                    <!-- Item 1 -->
-                    <div class="timeline-item">
-                        <div class="timeline-year">2027</div>
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
+        <!-- Education -->
+        <section id="education" class="section">
+            <div class="container section-grid">
+                <p class="section-label">Education</p>
+                <div class="rows reveal-stagger">
+                    <div class="row">
+                        <span class="row-year">2027</span>
+                        <div>
                             <h3>VIT Bhopal University</h3>
-                            <p class="timeline-subtitle">B.Tech in Computer Science and Engineering</p>
-                            <p class="timeline-text">
-                                Expected Graduation: 2027. Building a strong foundation in data structures, algorithms, and problem-solving. Proficient in multiple programming languages and web technologies.
-                            </p>
+                            <p class="row-sub">B.Tech, Computer Science and Engineering · Expected 2027</p>
+                            <p>Foundations in data structures, algorithms and problem-solving across multiple languages and web technologies.</p>
                         </div>
+                        <span></span>
                     </div>
-                    <!-- Item 2 -->
-                    <div class="timeline-item">
-                        <div class="timeline-year">2023</div>
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
+                    <div class="row">
+                        <span class="row-year">2023</span>
+                        <div>
                             <h3>Delhi Public School, Gwalior</h3>
-                            <p class="timeline-subtitle">Higher Secondary School (Class 12)</p>
-                            <p class="timeline-text">
-                                Science and Mathematics — laying the groundwork for a career in engineering and technology.
-                            </p>
+                            <p class="row-sub">Class 12 — Science &amp; Mathematics</p>
                         </div>
+                        <span></span>
                     </div>
-                    <!-- Item 3 -->
-                    <div class="timeline-item">
-                        <div class="timeline-year">2021</div>
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
+                    <div class="row">
+                        <span class="row-year">2021</span>
+                        <div>
                             <h3>Delhi Public School, Gwalior</h3>
-                            <p class="timeline-subtitle">Lower Secondary School (Class 10)</p>
-                            <p class="timeline-text">
-                                Core academic and foundational subjects.
-                            </p>
+                            <p class="row-sub">Class 10</p>
                         </div>
+                        <span></span>
                     </div>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            
-            <!-- Hobbies Section -->
-            <section class="section hobbies-section">
-                <h2 class="section-title center">Interests</h2>
-                <div class="skills-grid hobbies-grid">
-                    <div class="skill-card">
-                        <i class="fas fa-biking skill-icon" style="color: var(--accent-color);"></i>
-                        <p>Biking</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-headphones skill-icon" style="color: var(--accent-color);"></i>
-                        <p>Listening to Music</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-plane skill-icon" style="color: var(--accent-color);"></i>
-                        <p>Travelling</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-horse skill-icon" style="color: var(--accent-color);"></i>
-                        <p>Horse Riding</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-gamepad skill-icon" style="color: var(--accent-color);"></i>
-                        <p>Gaming</p>
-                    </div>
-                </div>
-            </section>
-            
-            <!-- Achievements Section -->
-            <section class="section achievements-section">
-                <h2 class="section-title center">Achievements</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content" style="width: 100%;">
-                            <h3>Karate &amp; Martial Arts</h3>
-                            <p class="timeline-text">
-                                &bull; Black Belt (1st Dan) in Karate.<br>
-                                &bull; Represented Madhya Pradesh in Karate at Nationals and earned multiple medals.<br>
-                                &bull; MMA &mdash; State Level Gold Medal.<br>
-                                &bull; Muay Thai &mdash; State Level Gold Medal.
-                            </p>
+        <!-- Certifications -->
+        <section id="certifications" class="section">
+            <div class="container section-grid">
+                <p class="section-label">Certifications</p>
+                <div class="rows compact reveal-stagger">
+                    <div class="row">
+                        <div>
+                            <h3>Google IT Support Professional Certificate</h3>
+                            <p>Troubleshooting, networking, operating systems, system administration and security.</p>
                         </div>
+                        <a class="row-link" href="https://www.credly.com/badges/9366a8f5-646c-48aa-bb1f-978a7176886a/public_url" target="_blank" rel="noopener">Credential <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                    <div class="row">
+                        <div>
+                            <h3>The Bits and Bytes of Computer Networking</h3>
+                            <p>Coursera / Google — TCP/IP, the OSI model, network layers and communication fundamentals.</p>
+                        </div>
+                        <a class="row-link" href="https://www.coursera.org/account/accomplishments/records/3U4SD3WAN1LU" target="_blank" rel="noopener">Credential <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                    <div class="row">
+                        <div>
+                            <h3>Programming in Java</h3>
+                            <p>Core Java, OOP, exceptions, file I/O, Collections, multithreading and the Stream API.</p>
+                        </div>
+                        <span></span>
+                    </div>
+                    <div class="row">
+                        <div>
+                            <h3>Python Essentials</h3>
+                            <p>Data types, control flow, functions, data structures, exceptions and object-oriented programming.</p>
+                        </div>
+                        <span></span>
                     </div>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <!-- Contact Section -->
-            <section id="contact" class="section contact-section">
-                <h2 class="section-title center">Contact Me</h2>
-                
-                <div class="contact-container">
-                    <div class="contact-info">
-                        <div class="contact-box">
-                            <i class="fas fa-envelope"></i>
-                            <span>naharsinghranas@gmail.com</span>
+        <!-- Achievements -->
+        <section id="achievements" class="section">
+            <div class="container section-grid">
+                <p class="section-label">Beyond code</p>
+                <div>
+                    <div class="achievements reveal-stagger">
+                        <div class="achievement glow">
+                            <strong>Black Belt, 1st Dan</strong>
+                            <span>Karate</span>
                         </div>
-                        <div class="contact-box">
-                            <i class="fas fa-phone"></i>
-                            <span>+91 8269016285</span>
+                        <div class="achievement glow">
+                            <strong>National representative</strong>
+                            <span>Karate, Madhya Pradesh — multiple medals</span>
                         </div>
-                        <div class="contact-box">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Gwalior, Madhya Pradesh, India</span>
+                        <div class="achievement glow">
+                            <strong>State gold medal</strong>
+                            <span>Mixed Martial Arts</span>
                         </div>
-                        <div class="footer-socials left-align">
-                            <a href="https://www.linkedin.com/in/nahar-singh-rana-985026342" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="https://github.com/SenseiNSR" target="_blank"><i class="fab fa-github"></i></a>
-                            <a href="mailto:naharsinghranas@gmail.com"><i class="fas fa-envelope"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        <div class="achievement glow">
+                            <strong>State gold medal</strong>
+                            <span>Muay Thai</span>
                         </div>
                     </div>
-                    
-                    <form class="contact-form" id="contactForm">
-                        <input type="text" id="senderName" placeholder="Your Name" required>
-                        <input type="email" id="senderEmail" placeholder="Your Email" required>
-                        <textarea id="senderMessage" placeholder="Your Message" rows="5" required></textarea>
-                        <div style="display: flex; gap: 15px; margin-top: 5px;">
-                            <button type="button" class="btn fill-btn" onclick="sendWhatsApp()">
-                                <i class="fab fa-whatsapp"></i> WhatsApp
-                            </button>
-                            <button type="button" class="btn contact-btn" onclick="sendEmail()">
-                                <i class="fas fa-envelope"></i> Email
-                            </button>
+                    <div class="interests">
+                        <h3>Interests</h3>
+                        <div class="tags">
+                            <span class="tag">Biking</span>
+                            <span class="tag">Music</span>
+                            <span class="tag">Travelling</span>
+                            <span class="tag">Horse riding</span>
+                            <span class="tag">Gaming</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section contact">
+            <div class="container section-grid">
+                <p class="section-label">Contact</p>
+                <div class="contact-grid">
+                    <div class="reveal">
+                        <h2 class="section-title">Let's build something.</h2>
+                        <p class="section-intro">Have an opportunity, a project or just a question? Drop me a message.</p>
+                        <div>
+                            <a class="contact-big" href="mailto:naharsinghranas@gmail.com">naharsinghranas@gmail.com</a>
+                            <button class="copy-btn" data-copy="naharsinghranas@gmail.com"><i class="far fa-copy"></i> Copy</button>
+                        </div>
+                        <ul class="contact-list">
+                            <li><i class="fas fa-phone"></i> +91 82690 16285</li>
+                            <li><i class="fas fa-location-dot"></i> Gwalior, Madhya Pradesh, India</li>
+                        </ul>
+                        <div class="socials">
+                            <a href="https://github.com/SenseiNSR" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/nahar-singh-rana-985026342" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                    <form class="form reveal" id="contactForm" novalidate>
+                        <label>Name
+                            <input type="text" id="senderName" placeholder="Your name" required>
+                        </label>
+                        <label>Email
+                            <input type="email" id="senderEmail" placeholder="you@example.com" required>
+                        </label>
+                        <label>Message
+                            <textarea id="senderMessage" rows="5" placeholder="What would you like to talk about?" required></textarea>
+                        </label>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-primary magnetic" data-send="email"><i class="fas fa-paper-plane"></i> Send email</button>
+                            <button type="button" class="btn btn-secondary magnetic" data-send="whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</button>
                         </div>
                     </form>
                 </div>
-            </section>
-        </div>
-    </div>
+            </div>
+        </section>
+    </main>
 
-    <!-- GSAP Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="script.js"></script>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>© <span id="year">2026</span> Nahar Singh Rana</span>
+            <a href="#top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <button class="to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <div class="toast" role="status" aria-live="polite"></div>
 
     <!-- Lightbox -->
-    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" tabindex="-1">
-        <button class="lightbox-close" aria-label="Close Lightbox">&times;</button>
-        <div class="lightbox-content">
-            <img id="lightbox-img" src="" alt="Fullscreen Screenshot">
-        </div>
-        <button class="lightbox-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
-        <button class="lightbox-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
-        <div class="lightbox-counter">1 / 1</div>
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <img src="" alt="">
     </div>
-    
+
+    <script src="script.js?v=2"></script>
 </body>
 </html>
